@@ -1,3 +1,5 @@
 En ese proyecto he elegido estas asignaturas ya que para añadir los documentos relacionados a la asignatura me parecían los mas interesantes.
 
+Esta va a ser la linea modificada en la rama 2
+
 Con este manual vamos a aprender a utilizar Git y GitHub desde cero de manera sencilla.
